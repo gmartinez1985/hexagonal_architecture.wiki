@@ -1,16 +1,30 @@
+# Introduction
+This system tries to represent a secured REST API of simple version of a system to manage incidence tickets. Something similar to JIRA.
+
 # Technical requirements
-There will be the follwing types of users: reporter, reviewer and developer.
-The API REST must have authentication and roles-... per action.
+There will be the follwing types of users: 
+* _Reporter_: Te creators of the incidence tickets.
+* _Reviewer_: Once a ticket has been created, they take decissions over them, and then they assign them to a Developer.
+* _Developer_: Once they have assigned incidences, the only thing they can do is to mark them as solved indicating the amount of time (in minutes) spent on them.
+* _Admin_: They can cancel and delete incidences, and create reports for solved incidences.
 
 The system must be able to perform the following actions:
-* Create a new incidence. An incidence must have a header and a description (such as an e-mail), and a type (feature or bug). Optionally it can contain an unique attachment in .rar or .zip format (no bigger than 50MB). 
-* During the creation process it should also be automatically recorded its creation date and who created it.
-* The system can have in parallel up to 10 incidences. The new incoming ones must remain on an iddle state until an old one is finished.
-* Special users called reviewers must be able to check the newly created incidences to check if they are well documented or not. In that case they can approve them, cancel them, or ask the creator to add more info and/or correct some fields.
-
-* It must be able to look for existing issues by: current status, creation date (to filter between dates), creator, assigned user, type. The response must be paginated with a default size of 5 results per request.
-* It must be able also to look for existing issues by its unique identifier.
-* It must be allowed to download the attachment of an incidence.
-* It must be possible to delete an incidence.
-* The system must allow the edition of the description of an incidint and if attachment (allowing also to remove ir or to append it if it originally doesn't have it), if the reviewer ask the creator to add more infor and/or correct some fields.
-* It must be audited all the actions performed over an incidence, adding a version number after each modification by its owner when requested by the refiewer, and when and who did it.
+* _Reporters_ must be able to create new incidences. An incidence must have a header (with no more than 100 characters) and a description (with no more than 5000 characters), and a type (feature or bug). Optionally it can contain an unique attachment file in .rar or .zip format (no bigger than 5MB). 
+* _Reviewers_ must be able to check the newly created incidences to decide if they are well documented or not. They can approve them, reject them, or ask to its _Reporter_ owner to add more info and/or correct some fields (the incidence is considered incompleted on this case). The only editable fields are: header, description and the attachment.
+* Rejected incidences are automatically considered cancelled after 24 hours.
+* When requested by a _Reviewer_, the _Reporter_ owner of an incompleted incidence is the only one who can modify the aforementioned fields. After each modification, the version of the incidence must be automatically increased.
+* When any _Reviewer_ checks an incidence, it has to be recorded its decission, and if it is rejected or considered incomplete it has also to be recorded the reason(s).
+* Only for the accepted incidences, _Reviewers_ can assign them to a _Developer_. An incidence can only be assigned to a _Developer_, but a _Developer_ can have assigned any number of incidences.
+* When a _Developer_ considers the incidence has been solved, they can mark them as solved indicating the amount of time (in minutes) spent on it, and the finishing date.
+* The revision process of an incidence can be repeated up to 100 iterations.
+* Everybody must be able to look for existing incidences by: current status, creation date (the exact date of between a range), creator, assigned user, and type. The response must be paginated with a default size of 5 results per request. 
+* Everybody must be able to look for existing issues by its unique identifier.
+* In both types of search operations, _Reporters_ must only be able to find the ones created by them, _Developers_ only the ones assigned to them, while _Reviewers_ and _Admins_ all of them.
+* It must be allowed to download the attachment of an incidence, but considering also the limitations on the previous point.
+* Only the _Admins_ can delete incidences by its unique identifier.
+* Only the _Admins_ can cancel any incidence. The only ones that can't be cancelled are the ones that have already been solved (or are already cancelled).
+* _Admins_ can create reports with the solved incidences. Once an incidence is on a report, it can't be included in any other report.
+* Reports are a list of solved incidences with the total amount of time invested on them, when it was created, when it was solved, and which _Developer_ worked on each one.
+* The system can handdle in parallel up to 10 incidences. The new incoming ones must remain on an iddle state until an old one is marked as solved or rejected. 
+* All the actions over an incidence must be audited, including who and when.
+* The REST API must be secured and each operation must only be available to the users with permissions to use them.
