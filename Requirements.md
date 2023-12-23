@@ -25,7 +25,7 @@ The system has the following characteristics:
 * Only the _Admins_ can delete incidences by its unique identifier.
 * Only the _Admins_ can cancel any incidence. The only ones that can't be cancelled are the ones that have already been solved (or are already cancelled).
 * _Admins_ can create reports with the solved incidences. Once an incidence is on a report, it can't be included in any other report.
-* Reports are a list of solved incidences with the total amount of time invested on them, when it was created, when it was solved, and which _Repairer_ worked on each one.
+* Reports are a list of solved incidences with the total amount of time invested on them, and when it was generated.
 * The system can handdle in parallel up to 10 incidences. The new incoming ones must remain on an iddle state until an old one is marked as solved or rejected. 
 * All the actions over an incidence must be audited, including who and when.
 * The 4 type of users belong to a company (which can be the same or different for each one). 
