@@ -10,7 +10,7 @@ There will be the follwing types of users:
 
 The system has the following characteristics:
 * _Reporters_ must be able to create new incidences. An incidence must have a header (with no more than 100 characters) and a description (with no more than 5000 characters), an affected client, and a severity (low, medium, high). Optionally it can contain an unique attachment file in .rar or .zip format (no bigger than 5MB). 
-* Client's data is composed by the name, lastname, email, phone cellular number in international format, and address data. The address data is composed by one field to indicate the address and secondary field to add optional data about the address (both of them with no more than 100 characters), and the postal code (5 digits).
+* Client's data is composed by the name, last name, email, phone cellular number in international format, and address data. The address data is composed by one field to indicate the address and secondary field to add optional data about the address (both of them with no more than 100 characters), and the postal code (5 digits).
 * _Reviewers_ must be able to check the newly created incidences to decide if they are well documented or not. They can approve them, reject them, or ask to its _Reporter_ owner to add more info and/or correct some fields (the incidence is considered incompleted on this case). The only editable fields are: header, description and the attachment.
 * Rejected incidences are automatically considered cancelled after 24 hours.
 * When requested by a _Reviewer_, the _Reporter_ owner of an incompleted incidence is the only one who can modify the aforementioned fields. After each modification, the version of the incidence must be automatically increased.
