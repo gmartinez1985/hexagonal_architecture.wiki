@@ -28,3 +28,11 @@ The system must be able to perform the following actions:
 * The system can handdle in parallel up to 10 incidences. The new incoming ones must remain on an iddle state until an old one is marked as solved or rejected. 
 * All the actions over an incidence must be audited, including who and when.
 * The REST API must be secured and each operation must only be available to the users with permissions to use them.
+
+The system must send emails to its users acording with the following criteria:
+* When a _Reporter_ creates a new incidence, all the _Reviewers_ must be informed. If the new incoming incidence is put on an iddle state, this notificacion has to be sent as soon as it leaves this state (unless it is cancelled). 
+* When a _Reviewer_ takes a decission over an incidence, its _Reported_ ownder must be informed.
+* Every time a _Reporter_ updates anything on an inconplete incidence, the _Reviewer_ reviewing it must be informed.
+* When a _Reviewer_ assigns a incidence to a _Developer_, the _Developer_ must be informed.
+* When a _Developer_ marks as solved an incidence, the _Admin_ must be informed.
+* When an incidence has been cancelled or deleted, the _Reporter_, _Reviewer_, and _Developer_ assigned to it must be informed. If at the moment of cancelling it, any of those roles haven't entered into action yet, then nobody with that role is informed. 
