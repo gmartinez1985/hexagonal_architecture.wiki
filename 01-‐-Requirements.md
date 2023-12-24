@@ -41,7 +41,3 @@ The system must send emails to its users acording with the following criteria:
 * When a _Reviewer_ assigns a incidence to a _Repairer_, the _Repairer_ must be informed.
 * When a _Repairer_ marks as solved an incidence, the _Admin_ must be informed.
 * When an incidence has been cancelled or deleted, the _Reporter_, _Reviewer_, and _Repairer_ assigned to it must be informed. If at the moment of cancelling it, any of those roles haven't entered into action yet, then nobody with that role is informed. 
-
-# State diagram
-![hexagonal_architecture_diagrams drawio](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/b8023834-32a3-4506-95e8-827d80d037b1)
-
