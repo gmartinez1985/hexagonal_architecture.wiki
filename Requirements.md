@@ -23,8 +23,8 @@ The system has the following characteristics:
 * Everybody must be able to look for existing issues by its unique identifier.
 * In both types of search operations, _Reporters_ must only be able to find the ones created by them, _Repairers_ only the ones assigned to them, while _Reviewers_ and _Admins_ all of them.
 * It must be allowed to download the attachment of an incidence, but considering also the limitations on the previous point.
-* Only the _Admins_ can mark as deleted incidences by its unique identifier.
 * Only the _Admins_ can cancel any incidence. The only ones that can't be cancelled are the ones that have already been solved (or are already cancelled).
+* Only the _Admins_ can delete incidences by its unique identifier. Already solved incidences can't be deleted.
 * _Admins_ can create reports with the solved incidences. Once an incidence is on a report, it can't be included in any other report.
 * Reports are a list of solved incidences with the total amount of time invested on them, and when it was generated.
 * The system can handdle in parallel up to 10 incidences. The new incoming ones must remain on an iddle state until an old one is marked as solved or rejected. 
