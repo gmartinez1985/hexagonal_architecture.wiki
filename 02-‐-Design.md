@@ -2,7 +2,7 @@
 ![hexagonal_architecture_diagrams-Use Cases Diagram drawio](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/2975816c-1b19-4d2f-b8a3-320a7d78b7e9)
 
 # Conceptual Diagram
-![hexagonal_architecture_diagrams-Conceptual Diagram drawio (3)](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/9e818693-57d4-4818-9da7-88386e9e9661)
+![hexagonal_architecture_diagrams-Conceptual Diagram drawio (4)](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/d2b88da5-1881-47b6-ae2f-d98358254e34)
 
 # State diagram
 ![hexagonal_architecture_diagrams-States Diagram drawio](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/c5998d8d-607b-40d8-9e78-f63b9f61f7bb)
