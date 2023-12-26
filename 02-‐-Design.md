@@ -30,3 +30,5 @@ The system can be decoupled in the following microservices:
 
 6. **Document Management Service:**
    - Uploading, storing, and retrieval of documents and attachments linked to incidents.
+
+![hexagonal_architecture_diagrams-Microservices Diagram drawio](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/ea3ef685-19db-4480-9e66-5f084d8701c1)
