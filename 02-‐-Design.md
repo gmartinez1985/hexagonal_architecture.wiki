@@ -32,3 +32,7 @@ The system can be decoupled in the following microservices:
    - Uploading, storing, and retrieval of documents and attachments linked to incidents.
 
 ![hexagonal_architecture_diagrams-Microservices Diagram drawio](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/ea3ef685-19db-4480-9e66-5f084d8701c1)
+
+# Data model
+## Incident Management Service
+![hexagonal_architecture_diagrams-Class Diagram drawio](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/1d5accfe-d6ee-41de-ab44-f981c6e4d661)
