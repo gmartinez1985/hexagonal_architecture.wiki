@@ -2,7 +2,7 @@
 ![hexagonal_architecture_diagrams-Use Cases Diagram drawio](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/2975816c-1b19-4d2f-b8a3-320a7d78b7e9)
 
 # Conceptual Diagram
-![hexagonal_architecture_diagrams-Conceptual Diagram drawio (5)](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/13c0d265-8ac5-4638-804b-4c248ea11120)
+![hexagonal_architecture_diagrams-Conceptual Diagram drawio (6)](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/f19fccc7-bb32-418c-926b-f8e2e9b077df)
 
 # State diagram
 ![hexagonal_architecture_diagrams-States Diagram drawio](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/c5998d8d-607b-40d8-9e78-f63b9f61f7bb)
@@ -35,4 +35,4 @@ The system can be decoupled in the following microservices:
 
 # Data model
 ## Incident Management Service
-![hexagonal_architecture_diagrams-Class Diagram drawio](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/1d5accfe-d6ee-41de-ab44-f981c6e4d661)
+![hexagonal_architecture_diagrams-Class Diagram drawio (1)](https://github.com/gmartinez1985/hexagonal_architecture/assets/55528370/af45fcbe-856e-43f3-ab2b-9edce7e18f3b)
